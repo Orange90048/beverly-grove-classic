@@ -1,1 +1,1 @@
-// placeholder
+function openImg(s){document.getElementById('lbimg').src=s;document.getElementById('lightbox').style.display='block';}
